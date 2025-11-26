@@ -1,0 +1,5 @@
+{
+  "name": "Divine Images",
+  "description": "An AI-powered application to restore, edit, and enhance photos using text prompts with Gemini. Features include multi-image generation, upscaling, and image analysis.",
+  "requestFramePermissions": []
+}
